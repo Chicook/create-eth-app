@@ -9,7 +9,6 @@ node_modules/
 
 # generic files
 .DS_Store
-.env*
 .pnp*
 npm-debug.log*
 tsconfig.tsbuildinfo
@@ -22,3 +21,4 @@ yarn-error.log*
 # templates
 templates/**/build/
 templates/**/src/types/
+config.bat
